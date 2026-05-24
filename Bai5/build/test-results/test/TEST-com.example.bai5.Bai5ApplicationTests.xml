@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.bai5.Bai5ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-24T19:46:15.662Z" hostname="DESKTOP-F0IG0MN" time="3.09">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.bai5.Bai5ApplicationTests" time="0.734"/>
+  <system-out><![CDATA[02:46:15.879 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai5.Bai5ApplicationTests]: Bai5ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+02:46:16.011 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai5.Bai5Application for test class com.example.bai5.Bai5ApplicationTests
+02:46:16.109 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai5.Bai5ApplicationTests]: Bai5ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+02:46:16.111 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai5.Bai5Application for test class com.example.bai5.Bai5ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+{"@timestamp":"2026-05-25T02:46:16.7018631+07:00","level":"INFO","logger_name":"com.example.bai5.Bai5ApplicationTests","thread_name":"Test worker","message":"Starting Bai5ApplicationTests using Java 17.0.18 with PID 3820 (started by PC in C:\\Users\\PC\\OneDrive\\Desktop\\Study\\Rikkei\\JavaService\\Session09\\Bai5)"}
+{"@timestamp":"2026-05-25T02:46:16.7139107+07:00","level":"INFO","logger_name":"com.example.bai5.Bai5ApplicationTests","thread_name":"Test worker","message":"No active profile set, falling back to 1 default profile: \"default\""}
+{"@timestamp":"2026-05-25T02:46:18.0051478+07:00","level":"INFO","logger_name":"com.example.bai5.Bai5ApplicationTests","thread_name":"Test worker","message":"Started Bai5ApplicationTests in 1.819 seconds (process running for 3.662)"}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
